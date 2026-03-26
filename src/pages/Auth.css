@@ -1,0 +1,99 @@
+.auth-page {
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.auth-page__bg {
+  position: fixed;
+  inset: 0;
+  background-image: url('https://assets.nflxext.com/ffe/siteui/vlv3/f841d4c7-10e1-40af-bcae-07a3f8dc141a/f6d7434e-d6de-4185-a6d4-c77a2d08737b/BR-pt-20231009-popsignuptwoweeks-perspective_alpha_website_large.jpg');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.4;
+  z-index: 0;
+}
+
+.auth-header {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  padding: 1.5rem 4%;
+}
+
+.auth-logo {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  color: var(--netflix-red);
+  letter-spacing: 2px;
+}
+
+.auth-card {
+  position: relative;
+  z-index: 1;
+  background: rgba(0,0,0,0.75);
+  border-radius: 4px;
+  padding: 3rem 4rem;
+  width: 100%;
+  max-width: 450px;
+  margin: auto;
+  animation: fadeIn 0.4s ease;
+}
+
+.auth-card__title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 1.5rem;
+}
+
+.auth-form { display: flex; flex-direction: column; }
+
+.auth-input {
+  background: #333 !important;
+  border: none !important;
+  border-radius: 4px !important;
+  color: #fff !important;
+  padding: 1rem !important;
+  font-size: 1rem !important;
+  font-family: var(--font-body) !important;
+  height: auto !important;
+}
+
+.auth-input::placeholder { color: #8c8c8c !important; }
+.auth-input:focus { box-shadow: none !important; outline: none !important; background: #454545 !important; }
+
+.auth-btn {
+  background: var(--netflix-red) !important;
+  color: #fff !important;
+  border: none !important;
+  border-radius: 4px !important;
+  padding: 0.85rem !important;
+  font-size: 1rem !important;
+  font-weight: 700 !important;
+  font-family: var(--font-body) !important;
+  transition: background var(--transition) !important;
+}
+
+.auth-btn:hover:not(:disabled) { background: #c4070f !important; }
+.auth-btn:disabled { opacity: 0.7 !important; cursor: not-allowed !important; }
+
+.auth-card__footer {
+  text-align: center;
+  margin-top: 1.5rem;
+  color: #8c8c8c;
+  font-size: 0.95rem;
+}
+
+.auth-card__link {
+  color: #fff;
+  font-weight: 700;
+}
+
+.auth-card__link:hover { text-decoration: underline; }
+
+@media (max-width: 560px) {
+  .auth-card { padding: 2rem 1.5rem; }
+}

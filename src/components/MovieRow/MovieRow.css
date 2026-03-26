@@ -1,0 +1,54 @@
+.movie-row {
+  padding: 1.5rem 4%;
+  position: relative;
+}
+
+.movie-row__title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #e5e5e5;
+  margin-bottom: 1rem;
+  letter-spacing: 0.5px;
+}
+
+.movie-row__wrapper {
+  position: relative;
+}
+
+.movie-row__track {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 2rem 0;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.movie-row__track::-webkit-scrollbar { display: none; }
+
+.movie-row__track > * {
+  scroll-snap-align: start;
+}
+
+.movie-row__arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 5;
+  background: rgba(20,20,20,0.7);
+  border: none;
+  color: #fff;
+  width: 40px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background var(--transition);
+}
+
+.movie-row__arrow:hover { background: rgba(20,20,20,0.95); }
+.movie-row__arrow--left  { left: 0; }
+.movie-row__arrow--right { right: 0; }
